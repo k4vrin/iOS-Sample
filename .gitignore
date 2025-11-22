@@ -44,3 +44,7 @@ fastlane/test_output
 *.gcno
 *.gcda
 *.profdata
+
+.idea
+*/.idea
+*/.idea/*
